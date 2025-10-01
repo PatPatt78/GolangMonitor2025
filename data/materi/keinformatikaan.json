@@ -1,0 +1,77 @@
+{
+  "title": "Keinformatikaan",
+  "heroImage": "img/materi/keinformatikaan-hero.jpg",
+  "pemateri": "Kang Fatih Maulana",
+  "moderator": "Kang Muhammad Faraby Thahrurrasyid",
+  "content": [
+    { "type": "paragraph", "text": "“Teknologi terus berkembang, zaman terus berubah, maka tentukan fokusmu agar bisa survive.”" },
+
+    { "type": "subheading", "text": "Software Engineering" },
+    {
+      "type": "list",
+      "items": [
+        "Membuat, merancang, dan memelihara aplikasi atau sistem perangkat lunak",
+        "Skill utama: pemrograman, software design",
+        "Jenjang karir: software engineer, mobile app developer, system architect"
+      ]
+    },
+
+    { "type": "subheading", "text": "AI & Data Science" },
+    {
+      "type": "list",
+      "items": [
+        "Mengolah data menjadi insight & membentuk kecerdasan buatan",
+        "Skill utama: statistika, machine learning, Python / R, TensorFlow",
+        "Jenjang karir: data scientist, AI engineer, machine learning specialist, data analyst"
+      ]
+    },
+
+    { "type": "subheading", "text": "Web Development" },
+    {
+      "type": "list",
+      "items": [
+        "Membangun website & aplikasi berbasis web",
+        "Skill utama: HTML, JavaScript, framework (React, Node.js), database",
+        "Jenjang karir: frontend, backend, fullstack, web designer"
+      ]
+    },
+
+    { "type": "subheading", "text": "Blockchain & Cryptography" },
+    {
+      "type": "list",
+      "items": [
+        "Teknologi desentralisasi untuk mencatat transaksi digital secara aman dan transparan",
+        "Skill utama: smart contract (Solidity, Rust), pemahaman consensus (PoW, PoS, Web3, DeFi, NFT, cryptography)"
+      ]
+    },
+
+    { "type": "subheading", "text": "Pentingnya Tujuan" },
+    {
+      "type": "paragraph",
+      "text": "Tujuan berfungsi sebagai kompas agar kita tahu arah; tanpa tujuan kita seperti kapal tanpa arah."
+    },
+
+    { "type": "subheading", "text": "Ikigai" },
+    {
+      "type": "paragraph",
+      "text": "Ikigai berasal dari bahasa Jepang yang berarti alasan untuk hidup. Konsepnya ada pada persilangan empat elemen: apa yang kamu cintai, apa yang dunia butuhkan, apa yang bisa kamu dibayar, apa yang kamu kuasai."
+    },
+
+    { "type": "subheading", "text": "S.M.A.R.T Goals Model" },
+    {
+      "type": "list",
+      "items": [
+        "Specific → jelas",
+        "Measurable → bisa diukur",
+        "Achievable → realistis",
+        "Relevant → sesuai minat / jurusan",
+        "Timebound → ada target waktu"
+      ]
+    },
+  {
+      "type": "image",
+      "src": "img/materi/dokumentasi-keif.jpg",
+      "caption": "Dokumentasi Keinformatikaan."
+  }
+  ]
+}

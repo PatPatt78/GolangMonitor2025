@@ -1,0 +1,57 @@
+{
+  "title": "Wahyu Memandu Ilmu",
+  "heroImage": "img/materi/wahyu-memandu-ilmu-hero.jpg",
+  "pemateri": "Dr. Cepy Slamet M. Kom.",
+  "moderator": "Kang Hanif Fanjarzuli",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Prinsip utama di UIN adalah “Wahyu Memandu Ilmu”. Prinsip ini bermula ketika para guru besar mendiskusikan ciri khas pendidikan di UIN. UIN memiliki 10 fakultas dengan bidang yang berbeda-beda, namun semuanya tetap harus memiliki kekhasan dalam pembelajaran. Salah satu ciri khas tersebut adalah bahwa mata kuliah keagamaan diwajibkan di seluruh fakultas. Setiap pengembangan keilmuan di UIN harus berbasis pada al-Qur’an. Karena itu, prinsip Wahyu Memandu Ilmu dijadikan landasan utama. Maksud dari Wahyu di sini adalah roh al-Qur’an beserta penjelasan hadis."
+    },
+
+    { "type": "subheading", "text": "Fondasi SKS untuk Kesuksesan Mahasiswa IF FST UIN" },
+    {
+      "type" :"paragraph",
+      "text" :"Roda kesuksesan paradigma SKS:"
+    },
+    {
+      "type": "list",
+      "items": [
+        
+        "SYUKUR — Ucapan/sikap terimakasih atas nikmat Allah.\n   - Ilmu: meyakini semua nikmat dari Allah.\n   - Hal: kegembiraan atas nikmat.\n   - Ketaatan terhadap ketentuan Allah.",
+        "KOMITMEN — Perjanjian melakukan sesuatu konsisten dan bertanggung jawab.",
+        "SABAR — Menahan diri, tidak mengeluh, tetap tabah, menjalankan perintah Allah."
+      ]
+    },
+
+    { "type": "subheading", "text": "EQ vs IQ dalam Kesuksesan" },
+    {
+      "type": "list",
+      "items": [
+        "EQ (Emotional Intelligence) berkontribusi 85–90% terhadap kesuksesan.",
+        "IQ (Intelligence Quotient) hanya 10–15%, memberi tiket awal kesuksesan."
+      ]
+    },
+
+    { "type": "subheading", "text": "Yang Harus Ada dalam Diri" },
+    {
+      "type": "list",
+      "items": [
+        "Pengendalian diri",
+        "Ketekunan",
+        "Semangat pantang menyerah",
+        "Motivasi"
+      ]
+    },
+
+    {
+      "type": "paragraph",
+      "text": "“Patience makes you are able to work under pressure.”"
+    },
+    {
+      "type": "image",
+      "src": "img/materi/dokumentasi-wmi.jpeg",
+      "caption": "Dokumentasi Wahyu Memandu Ilmu"
+    }
+  ]
+}

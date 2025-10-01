@@ -1,0 +1,239 @@
+:root{
+  --bg:#000; 
+  --fg:#3491ff; 
+  --muted:#1f6fd1; 
+  --accent:#7ec8ff; 
+  --danger:#ff5d73;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  line-height:1.55;
+}
+
+/* TERMINAL */
+.terminal{ min-height:100vh; padding:20px 18px 28px; white-space:pre-wrap; }
+.dim{ color:var(--muted); } .accent{ color:var(--accent); }
+.out{ margin:0 0 0; } .cmd{ color:var(--muted); } .error{ color:var(--danger); }
+
+.input-line{
+  display:flex; align-items:center; gap:8px;
+  position:sticky; bottom:0;
+  background:linear-gradient(180deg,transparent 0%, rgba(0,0,0,.65) 30%, rgba(0,0,0,.9) 100%);
+  padding-top:8px; padding-bottom:6px;
+}
+.prompt{ color:var(--muted); }
+#cli{ flex:1; background:transparent; border:none; outline:none; color:var(--fg); font:inherit; }
+.cursor{ animation:blink 1s steps(2,start) infinite; }
+@keyframes blink{ to{ opacity:0; } }
+
+#runBtn{
+  display:none; border:1px solid var(--muted); background:transparent; color:var(--fg);
+  padding:6px 10px; border-radius:8px; cursor:pointer;
+}
+#runBtn:hover{ border-color:var(--accent); }
+@media (max-width:720px){ #runBtn{ display:inline-block; } }
+
+/* WINDOW overlay */
+.window{
+  position:fixed; inset:0; display:none; place-items:center;
+  padding:18px; background:rgba(0,0,0,.55); backdrop-filter:blur(2px); z-index:50;
+}
+.window[aria-hidden="false"]{ display:grid; }
+
+.win-panel{
+  width:min(920px,96vw); max-height:min(84vh,900px);
+  border:1px solid var(--muted); border-radius:12px; overflow:hidden;
+  background:#04152a; box-shadow:0 12px 40px rgba(52,145,255,0.12);
+  display:grid; grid-template-rows:auto 1fr auto;
+}
+
+.win-header{
+  display:flex; align-items:center; gap:12px;
+  padding:12px 14px; border-bottom:1px solid rgba(126,200,255,.2);
+}
+#winTitle{ margin:0; font-size:18px; color:var(--accent); }
+
+.win-dots{ display:flex; gap:6px; }
+.win-dot{ width:8px; height:8px; border-radius:999px; background:rgba(126,200,255,.35); }
+.win-dot.active{ background:var(--accent); }
+
+.win-close{
+  margin-left:auto;
+  border:1px solid var(--muted); background:transparent; color:var(--fg);
+  width:32px; height:28px; border-radius:8px; cursor:pointer;
+}
+.win-close:hover{ border-color:var(--accent); }
+
+/* BODY dengan watermark tengah */
+.win-body{
+  position:relative; padding:14px 16px; overflow:auto; color:var(--fg);
+  background:center/42% no-repeat url("img/ui/gopher.png");
+}
+.win-body > *{ position:relative; z-index:1; }
+
+/* Mini blog materi */
+.win-body h3{ margin:14px 0 6px; font-size:16px; color:var(--accent); }
+.win-body p{ margin:8px 0; }
+.win-body ul{ margin:8px 0 10px 18px; padding:0; }
+.win-body li{ margin:4px 0; }
+
+/* ==== BINGKAI GAMBAR BERDASARKAN MODE ==== */
+.hero,
+.img-portrait,
+.img-landscape,
+.img-square {
+  display: block;
+  margin: 12px auto;
+  border: 2px solid rgba(126,200,255,.35);
+  border-radius: 10px;
+  padding: 6px;
+  background: rgba(8,30,60,.25);
+  box-shadow: 0 6px 14px rgba(0,0,0,.2);
+  object-fit: cover;
+}
+
+.img-landscape {
+  width: 360px;   
+  height: 203px;  
+}
+.img-portrait {
+  width: 240px;
+  height: 320px;
+}
+
+.hero {
+  max-width: 500px;
+  max-height: 280px;
+}
+
+/* ==== FRAME KONSISTEN UNTUK SEMUA GAMBAR ==== */
+.hero,
+.img-portrait,
+.img-landscape
+.img-square{
+  /* bingkai */
+  border: 2px solid rgba(126,200,255,.35);
+  border-radius: 12px;
+  padding: 6px;                 /* jarak isi ke bingkai */
+  background: rgba(8,30,60,.25);
+  box-shadow: 0 8px 22px rgba(52,145,255,.12);
+
+  /* tata letak */
+  display: block;
+  margin: 12px auto;            /* center */
+}
+
+/* opsional kecilin sedikit gap di caption (kalau ada) */
+.win-body p.dim + .hero,
+.win-body p.dim + .img-portrait,
+.win-body p.dim + .img-landscape{
+  margin-top: 6px;
+}
+
+/* Footer (slideshow pendahuluan) */
+.win-footer{ display:flex; align-items:center; gap:8px; padding:10px 14px; border-top:1px solid rgba(126,200,255,.2); }
+.spacer{ flex:1; }
+.btn{ border:1px solid var(--muted); background:transparent; color:var(--fg); padding:8px 12px; border-radius:10px; cursor:pointer; }
+.btn:hover{ border-color:var(--accent); }
+.btn.ghost{ opacity:.85; }
+
+.win-footer[aria-hidden="true"] { display: none; }
+.win-dots[aria-hidden="true"]   { display: none; }
+
+@media (max-width:560px){
+  .win-panel{ max-height:88vh; }
+  .win-body{ padding:12px; background-size:60%; }
+  #winTitle{ font-size:16px; }
+}
+@media (max-width: 640px){
+  .member-detail{
+    grid-template-columns: 1fr; 
+    text-align: center;
+  }
+  .member-detail img{
+    margin: 0 auto;
+  }
+}
+
+/* util */
+.hidden{ display:none !important; }
+
+.win-panel{
+  aspect-ratio: 4 / 3;                           
+  width: min(calc(88vh * (4/3)), 96vw);           
+  max-height: 88vh;
+}
+
+.members-title{ margin:0; font-size:16px; color:var(--accent); }
+.members-subtitle{ margin:6px 0 0; font-size:14px; color:var(--accent); }
+.member-detail{
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px 16px;
+  align-items: start;
+  max-width: 600px;  
+  margin: 0 auto;   
+}
+
+.tip-text{ margin-top:auto; text-align:center; font-size:12px; color:var(--muted); opacity:.9; }
+
+/* RESET semua window ke ukuran normal (default) */
+#window .win-panel{
+  width: min(980px, 96vw) !important;
+  max-height: 88vh !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+}
+
+/* KHUSUS daftar members (lebih kecil) */
+#window[data-kind="members"] .win-panel{
+  width: min(720px, 90vw) !important;
+  height: min(420px, 70vh) !important;
+}
+
+/* KHUSUS detail member (paling kecil) */
+#window[data-kind="member-detail"] .win-panel{
+  width: min(520px, 85vw) !important;
+  height: min(320px, 65vh) !important;
+}
+
+/* ==== Foto dokumentasi (bukan hero) ==== */
+/* Gambar selain yang pertama di dalam body jendela */
+#window .win-body img:not(:first-of-type){
+  max-width: 360px;
+  max-height: 220px;      /* kira-kira 16:9 */
+  object-fit: cover;
+  display: block;
+  margin: 12px auto;
+
+  /* frame */
+  border: 2px solid rgba(126,200,255,.35);
+  border-radius: 10px;
+  padding: 6px;
+  background: rgba(8,30,60,.25);
+  box-shadow: 0 6px 16px rgba(52,145,255,.12);
+}
+
+/* Caption tepat setelah gambar → lebih rapih */
+#window .win-body img:not(:first-of-type) + p.dim{
+  text-align: center;
+  margin-top: 6px;
+}
+
+/* Responsif */
+@media (max-width: 560px){
+  #window .win-body img:not(:first-of-type){
+    max-width: 82vw;
+    max-height: 46vw;
+  }
+}
+#window .win-body .hero{
+  width: min(560px, 92% ) !important;  
+  aspect-ratio: 16 / 9 !important;     
+  height: auto !important;           
+  object-fit: cover !important;        
+}

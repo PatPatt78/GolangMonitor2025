@@ -1,0 +1,71 @@
+{
+  "title": "Pengantar Logika",
+  "heroImage": "img/materi/pengantar-logika-hero.jpg",
+  "pemateri": "Diaz Muhamad Azhar Azqia S. T.",
+  "moderator": "M Akhdan Al Hadi",
+  "content": [
+    { "type": "subheading", "text": "Dasar" },
+    {
+      "type": "paragraph",
+      "text": "Pengantar logika adalah pendahuluan sebelum kita mengetahui isinya. Pengetahuan ini berfungsi untuk memperkenalkan isi dan memberikan konteks kepada pembaca."
+    },
+
+    { "type": "subheading", "text": "Pengertian Logika" },
+    {
+      "type": "paragraph",
+      "text": "Logika berasal dari bahasa Yunani logos yang berarti kata, ucapan, atau alasan. Menurut Aristoteles, logika adalah disiplin ilmu yang mempelajari aturan-aturan berpikir valid secara sistematis dan teratur."
+    },
+
+    { "type": "subheading", "text": "Konsep Logika" },
+    {
+      "type": "list",
+      "items": [
+        "Penalaran → kerangka berpikir atau proses berpikir",
+        "Argumen → pernyataan",
+        "Deduktif → penarikan kesimpulan dari hal umum ke hal khusus",
+        "Induktif → penarikan kesimpulan dari hal khusus ke hal umum"
+      ]
+    },
+
+    { "type": "subheading", "text": "Logika dan Aturan" },
+    {
+      "type": "list",
+      "items": [
+        "Logika dan agama tidak bisa disatukan, tapi mereka saling bertautan.",
+        "Jika aturan menyangkut agama, maka aturan harus diutamakan."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Diagram hubungan:\nLogic <==> Agama\n   | \n   |-- Culture\n   |-- Aturan"
+    },
+
+    { "type": "subheading", "text": "Sistematis Mikir dan Critical Thinking" },
+    {
+      "type": "list",
+      "items": [
+        "Sistematis Mikir: Dengerin → Artin → Pikirin",
+        "Critical Thinking: Arti kata → Arti kalimat → Arti nada"
+      ]
+    },
+
+    { "type": "subheading", "text": "Kesalahan Berpikir" },
+    {
+      "type": "list",
+      "items": [
+        "Menyerang pribadi, bukan argumen (ad hominem)",
+        "Ikut-ikutan karena mayoritas percaya (bandwagon)",
+        "Menganggap dua hal berhubungan sebab-akibat padahal tidak (false cause)",
+        "Menarik kesimpulan umum dari sampel kecil (generalisasi berlebihan)"
+        
+      
+      ]
+    },
+    {
+      "type": "image",
+      "src": "img/materi/dokumentasi-penglog.jpeg",
+      "caption": "Dokumentasi Pengantar Logika",
+      "mode" : "landscape"
+    }
+  ]
+}

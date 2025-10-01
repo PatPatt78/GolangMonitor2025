@@ -1,0 +1,155 @@
+{
+  "title": "Stadium General",
+  "heroImage": "img/materi/stadium-general-hero.png",
+  "pemateri": "Dr. Dian Sa’adillah Maylawati, S. Kom., M. T.",
+  "moderator": "Kang Fatih Maulana",
+  "content": [
+    { "type": "subheading", "text": "Learning Path to S.T" },
+    {
+      "type": "list",
+      "items": [
+        "Menyelesaikan seluruh mata kuliah selain tugas akhir (±147 SKS)",
+        "Kerja Praktik (KP) / magang industri",
+        "Seminar hasil kerja praktik",
+        "Seminar proposal tugas akhir",
+        "Bimbingan bersama / kolokium rutin",
+        "Ibadah tilawah/tahfidz sesuai ketentuan prodi",
+        "Ujian komprehensif (uji pemahaman lintas mata kuliah)",
+        "Penyusunan & sidang tugas akhir (munaqasyah)"
+      ]
+    },
+
+    { "type": "subheading", "text": "Program Akademik" },
+    {
+      "type": "list",
+      "items": [
+        "Program Sarjana (S1)",
+        "Program Magister (S2)",
+        "Program Doktor (S3)",
+        "Pendidikan Profesi & Sertifikasi",
+        "Program Pengembangan Kompetensi (short course, bootcamp, workshop)"
+      ]
+    },
+
+    { "type": "subheading", "text": "Sistem Penyelenggaraan Program" },
+    {
+      "type": "list",
+      "items": [
+        "Kelas Reguler (pagi/siang)",
+        "Kelas Non-Reguler (sore/malam/pekanan) sesuai kebijakan"
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Akademik — Kode Etik & Tata Tertib Mahasiswa" },
+    {
+      "type": "paragraph",
+      "text": "Kode etik mengatur sikap, tutur kata, dan perbuatan mahasiswa sebagai insan akademik UIN Sunan Gunung Djati Bandung. Nilai luhur ini menjadi pedoman untuk menjaga akhlak, suasana akademik yang kondusif, serta reputasi almamater."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Menjunjung tinggi ajaran agama dan akhlak mulia dalam setiap aktivitas kampus.",
+        "Bertindak jujur, disiplin, dan bertanggung jawab sebagai sivitas akademika dan warga negara.",
+        "Menghormati dosen, tenaga kependidikan, dan sesama mahasiswa.",
+        "Menjaga nama baik pribadi, program studi, dan universitas—di luring maupun daring.",
+        "Menghindari plagiarisme, kecurangan akademik, dan penyalahgunaan fasilitas kampus."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Mahasiswa — Belajar" },
+    {
+      "type": "list",
+      "items": [
+        "Belajar adalah ikhtiar sepanjang hayat; jadikan ilmu sebagai wasilah untuk kemaslahatan.",
+        "Niat yang benar, kesungguhan, dan kerja keras adalah kunci capaian akademik.",
+        "Menghargai dan memanfaatkan waktu; membuat jadwal belajar yang realistis.",
+        "Buku dan referensi ilmiah adalah sahabat belajar; biasakan membaca sebelum dan sesudah perkuliahan.",
+        "Mencatat poin penting, merangkum materi, dan menindaklanjuti dengan latihan soal/praktik.",
+        "Menggunakan sumber rujukan yang valid (jurnal, prosiding, standar, dokumentasi resmi).",
+        "Mengelola tugas tepat waktu; menghindari menunda tanpa alasan yang sah.",
+        "Belajar kolaboratif: kelompok belajar, peer review, dan diskusi ilmiah.",
+        "Mencari bimbingan saat menemui kesulitan—kepada asisten/mentor/dosen pengampu."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Mahasiswa — Diskusi" },
+    {
+      "type": "list",
+      "items": [
+        "Aktif berdiskusi dengan sikap santun; berbicara saat dipersilakan, tidak memotong pembicaraan.",
+        "Kritis terhadap ide, bukan terhadap pribadi; gunakan data dan argumen logis.",
+        "Menghargai perbedaan pendapat sebagai peluang memperkaya sudut pandang.",
+        "Menanggapi pertanyaan dengan jelas, ringkas, dan relevan dengan topik.",
+        "Mencantumkan sumber saat menyitir gagasan, gambar, atau angka dari pihak lain."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Pemanfaatan Fasilitas Kampus" },
+    {
+      "type": "list",
+      "items": [
+        "Menjaga kebersihan, kerapihan, dan keutuhan fasilitas (kelas, lab, perpustakaan).",
+        "Menggunakan fasilitas pada waktu yang ditetapkan (mis. 07.00–18.00 WIB atau sesuai regulasi setempat).",
+        "Mematuhi SOP laboratorium (APD, log penggunaan alat, larangan instalasi software ilegal).",
+        "Hemat energi: matikan lampu/AC/perangkat saat selesai digunakan.",
+        "Tidak menggunakan fasilitas kampus untuk aktivitas yang melanggar hukum/etika."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Pergaulan Sesama Mahasiswa" },
+    {
+      "type": "list",
+      "items": [
+        "Menumbuhkan sikap toleran, saling menghormati, dan gotong-royong.",
+        "Tidak mendiskriminasi berdasarkan suku, agama, ras, bahasa, atau latar belakang.",
+        "Menghindari perundungan (bullying), kekerasan fisik/psikis, dan pelecehan.",
+        "Saling menasihati dalam kebaikan; menyelesaikan konflik dengan cara musyawarah.",
+        "Menjaga batas pergaulan sesuai norma dan etika yang berlaku."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Berpakaian & Penampilan" },
+    {
+      "type": "list",
+      "items": [
+        "Berpakaian menutup aurat, rapi, bersih, dan sopan.",
+        "Perempuan berjilbab/berkerudung; pakaian tidak ketat/transparan.",
+        "Laki-laki berpakaian rapi, tidak berambut gondrong, dan menjaga kerapihan.",
+        "Menghindari atribut yang tidak sesuai dengan lingkungan akademik."
+      ]
+    },
+
+    { "type": "subheading", "text": "Etika Pergaulan dengan Dosen & Tendik" },
+    {
+      "type": "list",
+      "items": [
+        "Menghormati dosen dan tenaga kependidikan; gunakan sapaan yang pantas.",
+        "Menghubungi dosen pada waktu yang wajar dan melalui kanal resmi (email/SIA/kelas).",
+        "Mematuhi arahan akademik selama tidak bertentangan dengan norma/aturan.",
+        "Berpartisipasi aktif di kelas dan menyiapkan materi sebelum perkuliahan."
+      ]
+    },
+
+    { "type": "subheading", "text": "Sanksi" },
+    {
+      "type": "paragraph",
+      "text": "Pelanggaran terhadap kode etik dan tata tertib dapat berkonsekuensi sanksi bertingkat sesuai tingkat pelanggaran."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Teguran lisan/tertulis dan pembinaan.",
+        "Pembatasan mengikuti layanan/kegiatan akademik dalam periode tertentu.",
+        "Kewajiban ganti rugi (jika menimbulkan kerusakan/kerugian).",
+        "Skorsing dari kegiatan akademik.",
+        "Drop out (dengan hormat / tidak hormat) sesuai ketentuan yang berlaku."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "img/materi/dokumentasi-stadgen.jpeg",
+      "caption": "Dokumentasi Stadium General",
+      "mode" : "landscape"
+    }
+  ]
+}

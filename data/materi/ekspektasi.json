@@ -1,0 +1,36 @@
+{
+  "title": "Ekspektasi",
+  "heroImage": "img/materi/ekspektasi-hero.jpg",
+  "pemateri": "Diman Fathurahman",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Ekspektasi adalah hal yang kita inginkan di masa yang akan datang setelah suatu kegiatan telah berhasil kita laksanakan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ekspektasi MABA 25 TIF:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "1. Mandiri",
+        "2. Efektif",
+        "3. Bertanggung jawab",
+        "4. Solutif",
+        "5. Leadership",
+        "6. Percaya Diri",
+        "7. Responsif",
+        "8. Kritis",
+        "9. Mampu memahami sistem pembelajaran di kampus serta mengenal lebih dalam jurusan",
+        "10. Displin",
+        "11. Integritas"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "img/materi/dokumentasi-expect.jpeg",
+      "caption": "Dokumentasi Ekspektasi"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kelompok Golang — Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <noscript>Website ini butuh JavaScript untuk berjalan.</noscript>
+</head>
+<body>
+  <main id="app">
+    <!-- TERMINAL -->
+    <section id="terminal" class="terminal" role="application" aria-label="Hacker terminal">
+      <div class="out" id="boot">
+        <span class="dim">Golang Portofolio</span><br />
+        Type <span class="accent">GO</span> to start.
+      </div>
+
+      <form class="input-line" id="cliForm" autocomplete="off">
+        <span class="prompt">&gt;</span>
+        <input id="cli" type="text" inputmode="text" enterkeyhint="send"
+               autocapitalize="off" autocomplete="off" spellcheck="false"
+               aria-label="Ketik perintah di sini" />
+        <button type="submit" class="btn" id="runBtn" aria-label="Jalankan perintah">Run</button>
+        <span class="cursor">▌</span>
+      </form>
+    </section>
+
+    <!-- WINDOW overlay -->
+    <div id="window" class="window" aria-hidden="true">
+      <div class="win-panel">
+        <header class="win-header">
+          <h2 id="winTitle">Judul</h2>
+          <div id="winDots" class="win-dots" aria-hidden="true"></div>
+          <button type="button" class="win-close" id="winClose" aria-label="Tutup (Esc)">✕</button>
+        </header>
+
+        <div id="winBody" class="win-body">
+        </div>
+
+        <footer class="win-footer" id="winFooter" aria-hidden="true">
+          <button type="button" class="btn ghost" id="btnBack">❮ Back</button>
+          <div class="spacer"></div>
+          <button type="button" class="btn" id="btnNext">Next ❯</button>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

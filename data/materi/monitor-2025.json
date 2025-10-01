@@ -1,0 +1,31 @@
+{
+  "title": "Monitor 2025",
+  "heroImage": "img/materi/monitor-hero.jpeg",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Monitor adalah akronim dari Masa Orientasi Mahasiswa Teknik Informatika. Kegiatan ini merupakan ajang bagi mahasiswa baru untuk mengenal lebih jauh apa itu Jurusan Teknik Informatika."
+    },
+
+    { "type": "subheading", "text": "Tema" },
+    {
+      "type": "paragraph",
+      "text": "Membentuk Mahasiswa Teknik Informatika SAKTI dan berdaya saing dalam menjawab disrupsi digital era Society 5.0. Mahasiswa baru diajak untuk mampu beradaptasi di lingkungan kampus."
+    },
+
+    { "type": "subheading", "text": "Makna Logo Monitor" },
+    {
+      "type": "list",
+      "items": [
+        "Tunas — melambangkan mahasiswa baru Teknik Informatika yang membawa harapan baru untuk tumbuh dan berkembang menjadi pohon yang kokoh di masa depan.",
+        "Sayap yang Memutar — simbol dari inovasi dan harapan yang terus berputar, terus berkembang, demi menggapai tujuan—tunas yang ingin diraih.",
+        "Burung Phoenix — burung legendaris yang penuh transformasi dan adaptasi, merepresentasikan Teknik Informatika yang selalu siap mengikuti pembaruan teknologi."
+      ]
+    },
+
+    {
+      "type": "paragraph",
+      "text": "MONITOR 2025 bukan sekadar perjalanan, tapi simbol semangat, harapan, dan transformasi!"
+    }
+  ]
+}
