@@ -152,11 +152,11 @@ function printSubjects(){
   print([
     "=== SUBJECTS ===",
     "",
-    "=== MABIM 1 ===",
+    "=== PEMBUKAAN ===",
     "  Stadium General",
     "  Ekspektasi",
     "",
-    "=== MABIM 2 ===",
+    "=== MABIM 1 ===",
     "  Wahyu Memandu Ilmu",
     "  Pengantar Logika",
     "  Keinformatikaan",
@@ -439,3 +439,4 @@ async function renderMateri(cmd){
 
 
 function titleCase(s){ return s.replace(/\w\S*/g, t=> t[0].toUpperCase()+t.slice(1)); }
+
