@@ -16,10 +16,20 @@ const btnClose = document.getElementById('winClose');
 function print(text, cls=''){
   const line = document.createElement('div');
   line.className = cls ? `out ${cls}` : 'out';
-  line.textContent = text;
   term.insertBefore(line, form);
-  term.scrollTop = term.scrollHeight;
+
+  let i = 0;
+  function type(){
+    if (i < text.length){
+      line.textContent += text.charAt(i);
+      i++;
+      term.scrollTop = term.scrollHeight;
+      setTimeout(type, 15); // speed ketik
+    }
+  }
+  type();
 }
+
 function openWindow(title){
   winTitle.textContent = title || '';
   win.removeAttribute('data-kind');
@@ -426,5 +436,6 @@ async function renderMateri(cmd){
     console.error(err);
   }
 }
+
 
 function titleCase(s){ return s.replace(/\w\S*/g, t=> t[0].toUpperCase()+t.slice(1)); }
